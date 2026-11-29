@@ -1,0 +1,15 @@
+import pytest
+
+from aoc2022.day02 import part1
+
+
+@pytest.fixture
+def example():
+    return """A Y
+B X
+C Z
+"""
+
+
+def test_part1(example):
+    assert part1(example) == 15
