@@ -1,6 +1,6 @@
 import pytest
 
-from aoc2022.day01 import part1
+from aoc2022.day01 import part1, part2
 
 
 @pytest.fixture
@@ -24,3 +24,7 @@ def example():
 
 def test_part1(example):
     assert part1(example) == 24000
+
+
+def test_part2(example):
+    assert part2(example) == 45000
