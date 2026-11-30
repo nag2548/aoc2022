@@ -52,5 +52,5 @@ def part2(input_data: str) -> int:
 
 
 if __name__ == "__main__":
-    print("part 1: ", part1(read_input_as_string(2)))
-    print("part 2: ", part2(read_input_as_string(2)))
+    print("part 1:", part1(read_input_as_string(2)))
+    print("part 2:", part2(read_input_as_string(2)))
