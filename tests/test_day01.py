@@ -3,8 +3,8 @@ import pytest
 from aoc2022.day01 import part1, part2
 
 
-@pytest.fixture
-def example():
+@pytest.fixture(name="example")
+def example_fixture():
     return """1000
 2000
 3000

@@ -11,7 +11,15 @@ def part1(input_data: str) -> int:
 
 
 def part2(input_data: str) -> int:
-    return 0
+    lines = input_data.splitlines()
+    result = 0
+    for i in range(0, len(lines), 3):
+        for c in set(lines[i]):
+            if c in set(lines[i + 1]) and c in set(lines[i + 2]):
+                result = result + (
+                    ord(c) - ord("A") + 27 if c.isupper() else ord(c) - ord("a") + 1
+                )
+    return result
 
 
 if __name__ == "__main__":
