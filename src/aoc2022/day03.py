@@ -16,7 +16,7 @@ def part2(input_data: str) -> int:
     for i in range(0, len(lines), 3):
         for c in set(lines[i]):
             if c in set(lines[i + 1]) and c in set(lines[i + 2]):
-                result = result + (
+                result += (
                     ord(c) - ord("A") + 27 if c.isupper() else ord(c) - ord("a") + 1
                 )
     return result

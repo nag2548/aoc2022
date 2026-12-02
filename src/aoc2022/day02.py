@@ -16,11 +16,11 @@ def part1(input_data: str) -> int:
 
     total_score = 0
     for other, me in rounds:
-        total_score = total_score + me
+        total_score += +me
         if other == me:
-            total_score = total_score + 3
+            total_score += +3
         elif ((me - 2) % 3) == (other - 1):
-            total_score = total_score + 6
+            total_score += 6
     return total_score
 
 
@@ -39,7 +39,7 @@ def part2(input_data: str) -> int:
 
     total_score = 0
     for other, round_result in rounds:
-        total_score = total_score + round_result
+        total_score += round_result
         match round_result:
             case 0:
                 me = ((other + 4) % 3) + 1
@@ -47,7 +47,7 @@ def part2(input_data: str) -> int:
                 me = other
             case 6:
                 me = (other % 3) + 1
-        total_score = total_score + me
+        total_score += me
     return total_score
 
 
